@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Clientes</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        .botoes {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .cadastrar { background: #198754; }
+        .consultar { background: #0d6efd; }
+        .atualizar { background: #fd7e14; }
+        .excluir { background: #dc3545; }
+
+        #resultado {
+            margin-top: 20px;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Cadastro de Clientes</h2>
+
+    <form id="formCliente">
+
+       
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="endereco">Endereço:</label>
+        <input type="text" id="endereco" name="endereco" required>
+
+        <label for="telefone">Telefone:</label>
+        <input type="text" id="telefone" name="telefone" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <div class="botoes">
+
+            <button type="button"
+                class="cadastrar"
+                onclick="cadastrar()">
+                Cadastrar
+            </button>
+
+            <button type="button"
+                class="consultar"
+                onclick="consultar()">
+                Consultar
+            </button>
+
+            <button type="button"
+                class="atualizar"
+                onclick="atualizar()">
+                Atualizar
+            </button>
+
+            <button type="button"
+                class="excluir"
+                onclick="excluir()">
+                Excluir
+            </button>
+
+        </div>
+
+    </form>
+
+    <div id="resultado"></div>
+
+</div>
+
+<script>
+
+// Captura os dados do formulário
+function obterDados() {
+
+    const formulario = document.getElementById("formCliente");
+
+    return new FormData(formulario);
+}
+
+
+// Envia os dados para o arquivo PHP
+async function enviarDados(arquivo, dados) {
+
+    try {
+
+        const resposta = await fetch(arquivo, {
+            method: "POST",
+            body: dados
+        });
+
+        if (!resposta.ok) {
+            throw new Error("Erro na comunicação com o servidor.");
+        }
+
+        const resultado = await resposta.text();
+
+        document.getElementById("resultado").innerHTML =
+            resultado;
+
+    } catch (erro) {
+
+        document.getElementById("resultado").textContent =
+            "Erro: " + erro.message;
+
+    }
+}
+
+
+// CADASTRAR CLIENTE
+function cadastrar() {
+
+    const dados = obterDados();
+
+    enviarDados("cadastrar.php", dados);
+
+}
+
+
+// CONSULTAR CLIENTE
+function consultar() {
+
+    const dados = obterDados();
+
+    enviarDados("consultar.php", dados);
+
+}
+
+
+// ATUALIZAR CLIENTE
+function atualizar() {
+
+    const dados = obterDados();
+
+    enviarDados("atualizar.php", dados);
+
+}
+
+
+// EXCLUIR CLIENTE
+function excluir() {
+
+    const dados = obterDados();
+
+    if (!dados.get("id")) {
+        alert("Informe o código do cliente.");
+        return;
+    }
+
+    if (confirm("Deseja realmente excluir este cliente?")) {
+
+        enviarDados("excluir.php", dados);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
