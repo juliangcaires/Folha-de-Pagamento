@@ -1,0 +1,358 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2262" height="1172" viewBox="0 0 2262 1172" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="2262" height="1172" fill="#ffffff"/>
+<text x="40.0" y="38.0" font-size="17" font-weight="bold" text-anchor="start" fill="#000">MER — Modelo Entidade-Relacionamento (conceitual) — Folha de Pagamento — versão 2</text>
+<polyline points="1163.0,136.5 985.0,136.5 985.0,502.8 811.0,502.8" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1143.0" y="132.5" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(1,1)</text>
+<text x="831.0" y="498.8" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="867.8,502.8 903.5,486.8 939.2,502.8 903.5,518.8" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="903.5" y="506.2" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">emprega</text>
+<polyline points="661.0,144.0 406.0,144.0 406.0,469.9 661.0,469.9" fill="none" stroke="#000" stroke-width="1"/>
+<text x="641.0" y="140.0" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(1,1)</text>
+<text x="641.0" y="465.9" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(0,N)</text>
+<polygon points="533.5,469.9 568.5,453.9 603.5,469.9 568.5,485.9" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="568.5" y="473.4" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">ocupa</text>
+<polyline points="661.0,317.0 439.0,317.0 439.0,513.7 661.0,513.7" fill="none" stroke="#000" stroke-width="1"/>
+<text x="641.0" y="313.0" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(1,1)</text>
+<text x="641.0" y="509.7" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(0,N)</text>
+<polygon points="533.5,513.7 568.5,497.7 603.5,513.7 568.5,529.7" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="568.5" y="517.2" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">rege</text>
+<polyline points="1313.0,153.8 1539.0,153.8 1539.0,416.5 1313.0,416.5" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1333.0" y="149.8" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(1,1)</text>
+<text x="1333.0" y="412.5" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="1370.5,416.5 1405.5,400.5 1440.5,416.5 1405.5,432.5" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1405.5" y="420.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">define</text>
+<polyline points="1313.0,136.5 1517.0,136.5 1517.0,279.5 1350.0,279.5" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1333.0" y="132.5" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(1,1)</text>
+<text x="1370.0" y="275.5" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="1407.5,279.5 1442.5,263.5 1477.5,279.5 1442.5,295.5" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1442.5" y="283.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">possui</text>
+<polyline points="1313.0,119.2 1495.0,119.2 1495.0,115.8 1717.0,115.8" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1333.0" y="115.2" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(1,1)</text>
+<text x="1697.0" y="111.8" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(0,N)</text>
+<polygon points="1589.5,115.8 1624.5,99.8 1659.5,115.8 1624.5,131.8" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1624.5" y="119.3" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">abre</text>
+<polyline points="661.0,601.3 483.0,601.3 483.0,783.0 661.0,783.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="641.0" y="597.3" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(0,1)</text>
+<text x="641.0" y="779.0" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(0,1)</text>
+<polygon points="533.5,783.0 568.5,767.0 603.5,783.0 568.5,799.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="568.5" y="786.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">acessa</text>
+<polyline points="661.0,535.6 450.0,535.6 450.0,369.5 190.0,369.5" fill="none" stroke="#000" stroke-width="1"/>
+<text x="641.0" y="531.6" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(1,1)</text>
+<text x="210.0" y="365.5" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="247.5,369.5 282.5,353.5 317.5,369.5 282.5,385.5" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="282.5" y="373.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">tem</text>
+<polyline points="661.0,557.5 461.0,557.5 461.0,527.5 190.0,527.5" fill="none" stroke="#000" stroke-width="1"/>
+<text x="641.0" y="553.5" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(1,1)</text>
+<text x="210.0" y="523.5" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="247.5,527.5 282.5,511.5 317.5,527.5 282.5,543.5" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="282.5" y="531.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">sofre</text>
+<polyline points="661.0,579.4 472.0,579.4 472.0,693.0 221.0,693.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="641.0" y="575.4" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(1,1)</text>
+<text x="241.0" y="689.0" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,1)</text>
+<polygon points="278.5,693.0 313.5,677.0 348.5,693.0 313.5,709.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="313.5" y="696.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">paga</text>
+<polyline points="661.0,623.2 494.0,623.2 494.0,851.0 261.0,851.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="641.0" y="619.2" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(1,1)</text>
+<text x="281.0" y="847.0" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="318.5,851.0 353.5,835.0 388.5,851.0 353.5,867.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="353.5" y="854.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">possui</text>
+<polyline points="661.0,491.8 417.0,491.8 417.0,150.0 202.0,150.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="641.0" y="487.8" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(1,1)</text>
+<text x="222.0" y="146.0" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="259.5,150.0 294.5,134.0 329.5,150.0 294.5,166.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="294.5" y="153.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">solicita</text>
+<polyline points="661.0,645.1 505.0,645.1 505.0,994.0 190.0,994.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="641.0" y="641.1" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(0,N)</text>
+<text x="210.0" y="990.0" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="247.5,994.0 282.5,978.0 317.5,994.0 282.5,1010.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="282.5" y="997.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">recebe</text>
+<text x="282.5" y="1021.0" font-size="8.5" font-weight="normal" text-anchor="middle" fill="#555" font-style="italic">data_inicio, data_fim</text>
+<polyline points="661.0,762.0 428.0,762.0 428.0,198.0 202.0,198.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="641.0" y="758.0" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(0,1)</text>
+<text x="222.0" y="194.0" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="259.5,198.0 294.5,182.0 329.5,198.0 294.5,214.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="294.5" y="201.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">analisa</text>
+<polyline points="811.0,557.5 996.0,557.5 996.0,649.0 1163.0,649.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="831.0" y="553.5" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(1,1)</text>
+<text x="1143.0" y="645.0" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(0,N)</text>
+<polygon points="1035.5,649.0 1070.5,633.0 1105.5,649.0 1070.5,665.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1070.5" y="652.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">recebe</text>
+<polyline points="811.0,612.2 1007.0,612.2 1007.0,869.0 1163.0,869.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="831.0" y="608.2" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(1,1)</text>
+<text x="1143.0" y="865.0" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(0,N)</text>
+<polygon points="1035.5,869.0 1070.5,853.0 1105.5,869.0 1070.5,885.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1070.5" y="872.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">gera</text>
+<polyline points="1717.0,129.6 1506.0,129.6 1506.0,624.7 1313.0,624.7" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1697.0" y="125.6" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(1,1)</text>
+<text x="1333.0" y="620.7" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="1370.5,624.7 1405.5,608.7 1440.5,624.7 1405.5,640.7" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1405.5" y="628.2" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">contém</text>
+<polyline points="1717.0,143.4 1528.0,143.4 1528.0,844.7 1313.0,844.7" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1697.0" y="139.4" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(1,1)</text>
+<text x="1333.0" y="840.7" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="1370.5,844.7 1405.5,828.7 1440.5,844.7 1405.5,860.7" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1405.5" y="848.2" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">contém</text>
+<polyline points="1313.0,445.0 1561.0,445.0 1561.0,673.3 1313.0,673.3" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1333.0" y="441.0" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(1,1)</text>
+<text x="1333.0" y="669.3" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="1366.8,673.3 1405.5,657.3 1444.2,673.3 1405.5,689.3" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1405.5" y="676.8" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">classifica</text>
+<polyline points="1313.0,473.5 1572.0,473.5 1572.0,893.3 1313.0,893.3" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1333.0" y="469.5" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(1,N)</text>
+<text x="1333.0" y="889.3" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="1370.5,893.3 1405.5,877.3 1440.5,893.3 1405.5,909.3" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1405.5" y="896.8" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">detalha</text>
+<text x="1405.5" y="920.3" font-size="8.5" font-weight="normal" text-anchor="middle" fill="#555" font-style="italic">referencia, valor</text>
+<polyline points="1886.0,119.2 2055.0,119.2 2055.0,272.0 1910.0,272.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1906.0" y="115.2" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(1,1)</text>
+<text x="1930.0" y="268.0" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="1967.5,272.0 2002.5,256.0 2037.5,272.0 2002.5,288.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="2002.5" y="275.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">gera</text>
+<polyline points="1886.0,136.5 2066.0,136.5 2066.0,400.0 1867.0,400.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1906.0" y="132.5" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(1,1)</text>
+<text x="1887.0" y="396.0" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="1924.5,400.0 1959.5,384.0 1994.5,400.0 1959.5,416.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1959.5" y="403.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">gera</text>
+<polyline points="1886.0,153.8 2077.0,153.8 2077.0,528.0 1881.0,528.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1906.0" y="149.8" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(1,1)</text>
+<text x="1901.0" y="524.0" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,1)</text>
+<polygon points="1938.5,528.0 1973.5,512.0 2008.5,528.0 1973.5,544.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1973.5" y="531.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">gera</text>
+<polyline points="1717.0,157.2 1550.0,157.2 1550.0,1063.0 1313.0,1063.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1697.0" y="153.2" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(1,1)</text>
+<text x="1333.0" y="1059.0" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(0,N)</text>
+<polygon points="1370.5,1063.0 1405.5,1047.0 1440.5,1063.0 1405.5,1079.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1405.5" y="1066.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">envia</text>
+<polyline points="811.0,783.0 1018.0,783.0 1018.0,1063.0 1163.0,1063.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="831.0" y="779.0" font-size="10" font-weight="bold" text-anchor="start" fill="#000">(1,1)</text>
+<text x="1143.0" y="1059.0" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(0,N)</text>
+<polygon points="1035.5,1063.0 1070.5,1047.0 1105.5,1063.0 1070.5,1079.0" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="1070.5" y="1066.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">executa</text>
+<polyline points="661.0,804.0 516.0,804.0 516.0,948.5 661.0,948.5" fill="none" stroke="#000" stroke-width="1"/>
+<text x="641.0" y="800.0" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(1,1)</text>
+<text x="641.0" y="944.5" font-size="10" font-weight="bold" text-anchor="end" fill="#000">(0,N)</text>
+<polygon points="532.8,948.5 568.5,932.5 604.2,948.5 568.5,964.5" fill="#fff3d6" stroke="#9a6b00" stroke-width="1"/>
+<text x="568.5" y="952.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#000">registra</text>
+<rect x="1163.0" y="70.0" width="150.0" height="109.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="1163.0" y="70.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="1238.0" y="87.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">EMPRESA</text>
+<text x="1170.0" y="111.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_empresa</text>
+<text x="1170.0" y="126.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">cnpj</text>
+<text x="1170.0" y="141.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">nome_empresa</text>
+<text x="1170.0" y="156.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">categoria</text>
+<text x="1170.0" y="171.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">ativo</text>
+<rect x="661.0" y="70.0" width="150.0" height="124.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="661.0" y="70.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="736.0" y="87.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">CARGO</text>
+<text x="668.0" y="111.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_cargo</text>
+<text x="668.0" y="126.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">codigo</text>
+<text x="668.0" y="141.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">nome_cargo</text>
+<text x="668.0" y="156.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">departamento</text>
+<text x="668.0" y="171.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">faixa_salarial</text>
+<text x="668.0" y="186.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">ativo</text>
+<rect x="661.0" y="228.0" width="179.0" height="154.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="661.0" y="228.0" width="179.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="750.5" y="245.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">CONVENÇÃO COLETIVA</text>
+<text x="668.0" y="269.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_cct</text>
+<text x="668.0" y="284.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">sindicato</text>
+<text x="668.0" y="299.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">vigencia_inicio</text>
+<text x="668.0" y="314.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">vigencia_fim</text>
+<text x="668.0" y="329.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_base</text>
+<text x="668.0" y="344.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">piso_salarial</text>
+<text x="668.0" y="359.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">regras_jornada</text>
+<text x="668.0" y="374.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">perc_reajuste</text>
+<rect x="1717.0" y="597.0" width="150.0" height="154.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="1717.0" y="597.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="1792.0" y="614.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">TABELA LEGAL</text>
+<text x="1724.0" y="638.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_tabela</text>
+<text x="1724.0" y="653.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">tipo (INSS/IRRF)</text>
+<text x="1724.0" y="668.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">vigencia_inicio</text>
+<text x="1724.0" y="683.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">vigencia_fim</text>
+<text x="1724.0" y="698.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">faixa_inicial</text>
+<text x="1724.0" y="713.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">faixa_final</text>
+<text x="1724.0" y="728.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">aliquota</text>
+<text x="1724.0" y="743.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">deducao</text>
+<rect x="1163.0" y="356.0" width="150.0" height="154.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="1163.0" y="356.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="1238.0" y="373.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">RUBRICA</text>
+<text x="1170.0" y="397.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_rubrica</text>
+<text x="1170.0" y="412.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">codigo</text>
+<text x="1170.0" y="427.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">nome_rubrica</text>
+<text x="1170.0" y="442.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">natureza</text>
+<text x="1170.0" y="457.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">regra_calculo</text>
+<text x="1170.0" y="472.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">incide_inss / irrf / fgts</text>
+<text x="1170.0" y="487.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">conta_contabil</text>
+<text x="1170.0" y="502.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">ativa</text>
+<rect x="1163.0" y="213.0" width="187.0" height="109.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="1163.0" y="213.0" width="187.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="1256.5" y="230.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">CERTIFICADO DIGITAL</text>
+<text x="1170.0" y="254.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_certificado</text>
+<text x="1170.0" y="269.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">tipo (A1/A3)</text>
+<text x="1170.0" y="284.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">nome_arquivo</text>
+<text x="1170.0" y="299.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">senha_criptografada</text>
+<text x="1170.0" y="314.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">validade</text>
+<rect x="40.0" y="920.0" width="150.0" height="124.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="40.0" y="920.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="115.0" y="937.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">BENEFÍCIO</text>
+<text x="47.0" y="961.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_beneficio</text>
+<text x="47.0" y="976.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">nome</text>
+<text x="47.0" y="991.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">tipo</text>
+<text x="47.0" y="1006.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">forma_calculo</text>
+<text x="47.0" y="1021.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">valor</text>
+<text x="47.0" y="1036.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">ativo</text>
+<rect x="1717.0" y="70.0" width="169.0" height="109.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="1717.0" y="70.0" width="169.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="1801.5" y="87.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">COMPETÊNCIA</text>
+<text x="1724.0" y="111.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_competencia</text>
+<text x="1724.0" y="126.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">mes_ano</text>
+<text x="1724.0" y="141.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">status (ABERTA/FECHADA)</text>
+<text x="1724.0" y="156.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_fechamento</text>
+<text x="1724.0" y="171.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">responsavel</text>
+<rect x="661.0" y="416.0" width="150.0" height="259.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="661.0" y="416.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="736.0" y="433.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">COLABORADOR</text>
+<text x="668.0" y="457.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_colaborador</text>
+<text x="668.0" y="472.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">cpf</text>
+<text x="668.0" y="487.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">nome_completo</text>
+<text x="668.0" y="502.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">rg</text>
+<text x="668.0" y="517.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_nascimento</text>
+<text x="668.0" y="532.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">endereco</text>
+<text x="668.0" y="547.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">telefone</text>
+<text x="668.0" y="562.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">email</text>
+<text x="668.0" y="577.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_admissao</text>
+<text x="668.0" y="592.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">salario</text>
+<text x="668.0" y="607.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">jornada_trabalho</text>
+<text x="668.0" y="622.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">dados bancários</text>
+<text x="668.0" y="637.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">situacao</text>
+<text x="668.0" y="652.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_demissao</text>
+<text x="668.0" y="667.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">motivo_demissao</text>
+<rect x="661.0" y="709.0" width="150.0" height="124.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="661.0" y="709.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="736.0" y="726.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">USUÁRIO</text>
+<text x="668.0" y="750.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_usuario</text>
+<text x="668.0" y="765.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">login</text>
+<text x="668.0" y="780.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">nome_usuario</text>
+<text x="668.0" y="795.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">senha (hash)</text>
+<text x="668.0" y="810.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">perfil_acesso</text>
+<text x="668.0" y="825.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">ativo</text>
+<rect x="40.0" y="288.0" width="150.0" height="139.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="40.0" y="288.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="115.0" y="305.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">DEPENDENTE</text>
+<text x="47.0" y="329.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_dependente</text>
+<text x="47.0" y="344.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">nome</text>
+<text x="47.0" y="359.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_nascimento</text>
+<text x="47.0" y="374.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">grau_parentesco</text>
+<text x="47.0" y="389.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">dependente_irrf</text>
+<text x="47.0" y="404.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">salario_familia</text>
+<text x="47.0" y="419.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">ativo</text>
+<rect x="40.0" y="461.0" width="150.0" height="109.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="40.0" y="461.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="115.0" y="478.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">AFASTAMENTO</text>
+<text x="47.0" y="502.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_afastamento</text>
+<text x="47.0" y="517.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">tipo</text>
+<text x="47.0" y="532.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_inicio</text>
+<text x="47.0" y="547.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_fim</text>
+<text x="47.0" y="562.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">motivo</text>
+<rect x="40.0" y="604.0" width="181.0" height="154.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="40.0" y="604.0" width="181.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="130.5" y="621.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">PENSÃO ALIMENTÍCIA</text>
+<text x="47.0" y="645.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_pensao</text>
+<text x="47.0" y="660.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">beneficiario</text>
+<text x="47.0" y="675.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">tipo_calculo</text>
+<text x="47.0" y="690.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">valor</text>
+<text x="47.0" y="705.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_inicio</text>
+<text x="47.0" y="720.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_fim</text>
+<text x="47.0" y="735.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">dados bancários</text>
+<text x="47.0" y="750.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">ativo</text>
+<rect x="40.0" y="792.0" width="221.0" height="94.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="40.0" y="792.0" width="221.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="150.5" y="809.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">ESTABILIDADE PROVISÓRIA</text>
+<text x="47.0" y="833.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_estabilidade</text>
+<text x="47.0" y="848.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">tipo</text>
+<text x="47.0" y="863.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_inicio</text>
+<text x="47.0" y="878.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">prazo_vigencia</text>
+<rect x="40.0" y="70.0" width="162.0" height="184.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="40.0" y="70.0" width="162.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="121.0" y="87.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">SOLICITAÇÃO</text>
+<text x="47.0" y="111.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_solicitacao</text>
+<text x="47.0" y="126.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">tipo (FÉRIAS/ATESTADO)</text>
+<text x="47.0" y="141.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_solicitacao</text>
+<text x="47.0" y="156.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_inicio</text>
+<text x="47.0" y="171.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_fim</text>
+<text x="47.0" y="186.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">abono_pecuniario</text>
+<text x="47.0" y="201.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">arquivo</text>
+<text x="47.0" y="216.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">observacao</text>
+<text x="47.0" y="231.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">status</text>
+<text x="47.0" y="246.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_analise</text>
+<rect x="1163.0" y="544.0" width="150.0" height="186.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="1163.0" y="544.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="1238.0" y="561.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">EVENTO DA FOLHA</text>
+<text x="1170.0" y="585.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_evento</text>
+<text x="1170.0" y="600.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_evento</text>
+<text x="1170.0" y="615.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">quantidade</text>
+<text x="1170.0" y="630.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">valor</text>
+<rect x="1163.0" y="764.0" width="150.0" height="186.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="1163.0" y="764.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="1238.0" y="781.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">HOLERITE</text>
+<text x="1170.0" y="805.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_holerite</text>
+<text x="1170.0" y="820.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">total_proventos</text>
+<text x="1170.0" y="835.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">total_descontos</text>
+<text x="1170.0" y="850.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">base / valor INSS</text>
+<text x="1170.0" y="865.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">base / valor IRRF</text>
+<text x="1170.0" y="880.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">base / valor FGTS</text>
+<text x="1170.0" y="895.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">valor_liquido</text>
+<text x="1170.0" y="910.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_calculo</text>
+<rect x="1717.0" y="213.0" width="193.0" height="94.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="1717.0" y="213.0" width="193.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="1813.5" y="230.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">GUIA DE RECOLHIMENTO</text>
+<text x="1724.0" y="254.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_guia</text>
+<text x="1724.0" y="269.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">tipo (INSS/FGTS/IRRF)</text>
+<text x="1724.0" y="284.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">valor</text>
+<text x="1724.0" y="299.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">vencimento</text>
+<rect x="1717.0" y="341.0" width="150.0" height="94.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="1717.0" y="341.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="1792.0" y="358.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">RELATÓRIO</text>
+<text x="1724.0" y="382.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_relatorio</text>
+<text x="1724.0" y="397.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">tipo</text>
+<text x="1724.0" y="412.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">periodo</text>
+<text x="1724.0" y="427.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">formato_exportacao</text>
+<rect x="1717.0" y="469.0" width="164.0" height="94.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="1717.0" y="469.0" width="164.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="1799.0" y="486.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">REMESSA BANCÁRIA</text>
+<text x="1724.0" y="510.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_remessa</text>
+<text x="1724.0" y="525.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">padrao (CNAB/PIX)</text>
+<text x="1724.0" y="540.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">valor_total</text>
+<text x="1724.0" y="555.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_pagamento</text>
+<rect x="1163.0" y="984.0" width="150.0" height="134.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="1163.0" y="984.0" width="150.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="1238.0" y="1001.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">INTEGRAÇÃO</text>
+<text x="1170.0" y="1025.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_integracao</text>
+<text x="1170.0" y="1040.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">tipo</text>
+<text x="1170.0" y="1055.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_hora</text>
+<text x="1170.0" y="1070.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">status</text>
+<text x="1170.0" y="1085.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">protocolo</text>
+<text x="1170.0" y="1100.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">mensagem</text>
+<rect x="661.0" y="867.0" width="157.0" height="139.0" rx="0" fill="#fffaf3" stroke="#d79b00" stroke-width="1.2"/>
+<rect x="661.0" y="867.0" width="157.0" height="26.0" rx="0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2"/>
+<text x="739.5" y="884.5" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000">LOG DE AUDITORIA</text>
+<text x="668.0" y="908.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#000" text-decoration="underline">id_log</text>
+<text x="668.0" y="923.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">data_hora</text>
+<text x="668.0" y="938.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">endereco_ip</text>
+<text x="668.0" y="953.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">funcionalidade</text>
+<text x="668.0" y="968.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">acao_realizada</text>
+<text x="668.0" y="983.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">dados_anteriores</text>
+<text x="668.0" y="998.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">dados_novos</text>
+<rect x="1717.0" y="781.0" width="330.0" height="202.0" rx="0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="1727.0" y="799.0" font-size="11.5" font-weight="bold" text-anchor="start" fill="#000">Legenda</text>
+<text x="1727.0" y="820.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">Retângulo = entidade</text>
+<text x="1727.0" y="835.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">Losango = relacionamento</text>
+<text x="1727.0" y="850.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">Atributo sublinhado = identificador</text>
+<text x="1727.0" y="865.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">(mín,máx) junto da entidade = quantas</text>
+<text x="1727.0" y="880.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">  ocorrências dela se ligam a uma</text>
+<text x="1727.0" y="895.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">  ocorrência da outra entidade</text>
+<text x="1727.0" y="910.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">Texto em itálico sob o losango =</text>
+<text x="1727.0" y="925.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">  atributos do relacionamento (N:N)</text>
+<text x="1727.0" y="940.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000"></text>
+<text x="1727.0" y="955.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">TABELA LEGAL não se relaciona:</text>
+<text x="1727.0" y="970.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">  é consultada pelo cálculo da folha.</text>
+</svg>

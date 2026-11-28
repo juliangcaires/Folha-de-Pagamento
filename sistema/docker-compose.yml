@@ -1,0 +1,17 @@
+# Opcional: sobe só o MySQL 8 (use se você não tiver MySQL instalado).
+#   docker compose up -d
+# Depois ajuste o .env: DB_USER=root e DB_PASSWORD=folha123.
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: folha_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: folha123
+    ports:
+      - "3306:3306"
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    volumes:
+      - folha_mysql_dados:/var/lib/mysql
+volumes:
+  folha_mysql_dados:

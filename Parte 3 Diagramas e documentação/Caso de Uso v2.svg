@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1378" height="2332" viewBox="0 0 1378 2332" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1378" height="2332" fill="#ffffff"/>
+<rect x="476.0" y="60.0" width="672.0" height="2242.0" rx="0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+<text x="812.0" y="88.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#000">Sistema de Folha de Pagamento</text>
+<rect x="506.0" y="120.0" width="308.0" height="202.0" rx="0" fill="#f7f9fc" stroke="#7a8ca8" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="514.0" y="138.0" font-size="11" font-weight="bold" text-anchor="start" fill="#34495e">«módulo» Portal do Colaborador</text>
+<rect x="506.0" y="338.0" width="308.0" height="472.0" rx="0" fill="#f7f9fc" stroke="#7a8ca8" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="514.0" y="356.0" font-size="11" font-weight="bold" text-anchor="start" fill="#34495e">«módulo» Cadastros</text>
+<rect x="506.0" y="826.0" width="308.0" height="526.0" rx="0" fill="#f7f9fc" stroke="#7a8ca8" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="514.0" y="844.0" font-size="11" font-weight="bold" text-anchor="start" fill="#34495e">«módulo» Folha da competência</text>
+<rect x="506.0" y="1368.0" width="308.0" height="256.0" rx="0" fill="#f7f9fc" stroke="#7a8ca8" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="514.0" y="1386.0" font-size="11" font-weight="bold" text-anchor="start" fill="#34495e">«módulo» Documentos e relatórios</text>
+<rect x="506.0" y="1640.0" width="308.0" height="418.0" rx="0" fill="#f7f9fc" stroke="#7a8ca8" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="514.0" y="1658.0" font-size="11" font-weight="bold" text-anchor="start" fill="#34495e">«módulo» Integrações</text>
+<rect x="506.0" y="2074.0" width="308.0" height="202.0" rx="0" fill="#f7f9fc" stroke="#7a8ca8" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="514.0" y="2092.0" font-size="11" font-weight="bold" text-anchor="start" fill="#34495e">«módulo» Administração</text>
+<polyline points="268.0,218.0 542.0,176.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,218.0 542.0,230.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,218.0 542.0,284.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,394.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,448.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,502.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,556.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,610.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,664.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,718.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,772.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,882.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,936.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,990.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1044.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1098.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1152.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1206.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1260.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1314.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1424.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1478.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1532.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1586.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1696.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1750.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1804.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1858.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1912.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,1966.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,1195.0 542.0,2020.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,2172.0 542.0,2130.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,2172.0 542.0,2184.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="268.0,2172.0 542.0,2238.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<polyline points="234.0,1195.0 150.0,1195.0 150.0,222.0 224.0,222.0" fill="none" stroke="#000" stroke-width="1"/>
+<polygon points="234.0,222.0 220.0,230.0 220.0,214.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="234.0,2172.0 128.0,2172.0 128.0,238.0 224.0,238.0" fill="none" stroke="#000" stroke-width="1"/>
+<polygon points="234.0,238.0 220.0,246.0 220.0,230.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="120.0" y="718.5" font-size="10" font-weight="normal" text-anchor="end" fill="#000" font-style="italic">generalização</text>
+<circle cx="250.0" cy="196.0" r="9" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<polyline points="250.0,205.0 250.0,232.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="235.0,214.0 265.0,214.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="237.0,254.0 250.0,232.0 263.0,254.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="250.0" y="270.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">Colaborador</text>
+<circle cx="250.0" cy="1173.0" r="9" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<polyline points="250.0,1182.0 250.0,1209.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="235.0,1191.0 265.0,1191.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="237.0,1231.0 250.0,1209.0 263.0,1231.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="250.0" y="1247.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">Analista de</text>
+<text x="250.0" y="1261.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">Folha de Pagamento</text>
+<circle cx="250.0" cy="2150.0" r="9" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<polyline points="250.0,2159.0 250.0,2186.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="235.0,2168.0 265.0,2168.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="237.0,2208.0 250.0,2186.0 263.0,2208.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="250.0" y="2224.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">Administrador</text>
+<text x="250.0" y="2238.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">do Sistema</text>
+<ellipse cx="660.0" cy="176.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="180.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Solicitar férias</text>
+<ellipse cx="660.0" cy="230.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="234.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Consultar holerite</text>
+<ellipse cx="660.0" cy="284.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="288.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Enviar atestado</text>
+<ellipse cx="660.0" cy="394.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="398.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Manter Colaborador</text>
+<ellipse cx="660.0" cy="448.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="452.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Manter Dependente</text>
+<ellipse cx="660.0" cy="502.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="506.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Manter Cargo</text>
+<ellipse cx="660.0" cy="556.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="560.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Manter Empresa/Categoria</text>
+<ellipse cx="660.0" cy="610.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="614.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Manter Convenção Coletiva</text>
+<ellipse cx="660.0" cy="664.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="668.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Manter Rubrica</text>
+<ellipse cx="660.0" cy="718.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="722.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Manter Benefício</text>
+<ellipse cx="660.0" cy="772.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="776.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Manter Pensão Alimentícia</text>
+<ellipse cx="660.0" cy="882.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="886.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Lançar eventos da competência</text>
+<ellipse cx="660.0" cy="936.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="940.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Calcular folha de pagamento</text>
+<ellipse cx="660.0" cy="990.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="994.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Simular folha</text>
+<ellipse cx="660.0" cy="1044.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1048.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Registrar admissão/demissão</text>
+<ellipse cx="660.0" cy="1098.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1102.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Manter Afastamento/Licença</text>
+<ellipse cx="660.0" cy="1152.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1156.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Manter Estabilidade Provisória</text>
+<ellipse cx="660.0" cy="1206.0" rx="118" ry="22" fill="#e2f0d9" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1210.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Analisar solicitação</text>
+<ellipse cx="660.0" cy="1260.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1264.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Validar folha antes do fechamento</text>
+<ellipse cx="660.0" cy="1314.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1318.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Fechar folha de pagamento</text>
+<ellipse cx="660.0" cy="1424.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1428.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Emitir holerite e documentos legais</text>
+<ellipse cx="660.0" cy="1478.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1482.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Gerar guia de recolhimento</text>
+<ellipse cx="660.0" cy="1532.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1536.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Gerar relatórios gerenciais</text>
+<ellipse cx="660.0" cy="1586.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1590.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Exportar relatório</text>
+<ellipse cx="660.0" cy="1696.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1700.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Transmitir eSocial</text>
+<ellipse cx="660.0" cy="1750.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1754.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Transmitir DCTFWeb</text>
+<ellipse cx="660.0" cy="1804.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1808.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Transmitir FGTS Digital</text>
+<ellipse cx="660.0" cy="1858.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1862.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Importar ponto eletrônico</text>
+<ellipse cx="660.0" cy="1912.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1916.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Integrar dados financeiros</text>
+<ellipse cx="660.0" cy="1966.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="1970.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Integrar dados contábeis</text>
+<ellipse cx="660.0" cy="2020.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="2024.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Gerar remessa bancária</text>
+<ellipse cx="660.0" cy="2130.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="2134.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Manter Usuário e Perfil de Acesso</text>
+<ellipse cx="660.0" cy="2184.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="2188.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Consultar log de auditoria</text>
+<ellipse cx="660.0" cy="2238.0" rx="118" ry="22" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+<text x="660.0" y="2242.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Manter Certificado Digital</text>
+<ellipse cx="990.0" cy="1043.0" rx="118" ry="22" fill="#fff2cc" stroke="#000" stroke-width="1.2"/>
+<text x="990.0" y="1047.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#000">Registrar Log de Auditoria</text>
+<polyline points="778.0,1314.0 818.0,1314.0 818.0,1260.0 778.0,1260.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="789.0,1254.0 778.0,1260.0 789.0,1266.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="824.0" y="1291.0" font-size="10" font-weight="normal" text-anchor="start" fill="#000" font-style="italic">«include»</text>
+<polyline points="768.0,778.0 890.0,1029.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="879.8,1021.7 890.0,1029.0 890.6,1016.5" fill="none" stroke="#000" stroke-width="1"/>
+<text x="855.0" y="899.5" font-size="10" font-weight="normal" text-anchor="middle" fill="#000" font-style="italic">«include»</text>
+<polyline points="772.0,1306.0 890.0,1057.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="890.7,1069.5 890.0,1057.0 879.9,1064.4" fill="none" stroke="#000" stroke-width="1"/>
+<text x="865.0" y="1200.5" font-size="10" font-weight="normal" text-anchor="middle" fill="#000" font-style="italic">«include»</text>
+<polyline points="778.0,1696.0 1250.0,1471.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<circle cx="1268.0" cy="1449.0" r="9" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<polyline points="1268.0,1458.0 1268.0,1485.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1253.0,1467.0 1283.0,1467.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1255.0,1507.0 1268.0,1485.0 1281.0,1507.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="1268.0" y="1523.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">eSocial</text>
+<polyline points="778.0,1750.0 1250.0,1596.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<circle cx="1268.0" cy="1574.0" r="9" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<polyline points="1268.0,1583.0 1268.0,1610.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1253.0,1592.0 1283.0,1592.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1255.0,1632.0 1268.0,1610.0 1281.0,1632.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="1268.0" y="1648.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">DCTFWeb</text>
+<polyline points="778.0,1804.0 1250.0,1721.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<circle cx="1268.0" cy="1699.0" r="9" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<polyline points="1268.0,1708.0 1268.0,1735.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1253.0,1717.0 1283.0,1717.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1255.0,1757.0 1268.0,1735.0 1281.0,1757.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="1268.0" y="1773.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">FGTS Digital</text>
+<polyline points="778.0,1858.0 1250.0,1846.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<circle cx="1268.0" cy="1824.0" r="9" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<polyline points="1268.0,1833.0 1268.0,1860.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1253.0,1842.0 1283.0,1842.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1255.0,1882.0 1268.0,1860.0 1281.0,1882.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="1268.0" y="1898.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">Sistema de</text>
+<text x="1268.0" y="1912.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">Ponto Eletrônico</text>
+<polyline points="778.0,1912.0 1250.0,1971.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<circle cx="1268.0" cy="1949.0" r="9" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<polyline points="1268.0,1958.0 1268.0,1985.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1253.0,1967.0 1283.0,1967.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1255.0,2007.0 1268.0,1985.0 1281.0,2007.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="1268.0" y="2023.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">Sistema</text>
+<text x="1268.0" y="2037.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">Financeiro</text>
+<polyline points="778.0,1966.0 1250.0,2096.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<circle cx="1268.0" cy="2074.0" r="9" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<polyline points="1268.0,2083.0 1268.0,2110.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1253.0,2092.0 1283.0,2092.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1255.0,2132.0 1268.0,2110.0 1281.0,2132.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="1268.0" y="2148.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">Sistema</text>
+<text x="1268.0" y="2162.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">Contábil</text>
+<polyline points="778.0,2020.0 1250.0,2221.0" fill="none" stroke="#333" stroke-width="0.9"/>
+<circle cx="1268.0" cy="2199.0" r="9" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<polyline points="1268.0,2208.0 1268.0,2235.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1253.0,2217.0 1283.0,2217.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<polyline points="1255.0,2257.0 1268.0,2235.0 1281.0,2257.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="1268.0" y="2273.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">Sistema</text>
+<text x="1268.0" y="2287.0" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000">Bancário</text>
+<rect x="862.0" y="374.0" width="266.0" height="157.0" rx="0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="872.0" y="392.0" font-size="11.5" font-weight="bold" text-anchor="start" fill="#000">Nota</text>
+<text x="872.0" y="413.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">Registrar Log de Auditoria é</text>
+<text x="872.0" y="428.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">executado automaticamente em toda</text>
+<text x="872.0" y="443.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">inclusão, alteração, inativação,</text>
+<text x="872.0" y="458.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">cálculo, fechamento, transmissão</text>
+<text x="872.0" y="473.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">e acesso a dados sigilosos (RN7).</text>
+<text x="872.0" y="488.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">Os «include» mostram os casos em</text>
+<text x="872.0" y="503.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">que o log é parte obrigatória do</text>
+<text x="872.0" y="518.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">fluxo principal.</text>
+<rect x="862.0" y="551.0" width="266.0" height="97.0" rx="0" fill="#e2f0d9" stroke="#82b366" stroke-width="1"/>
+<text x="872.0" y="569.0" font-size="11.5" font-weight="bold" text-anchor="start" fill="#000">Analisar solicitação</text>
+<text x="872.0" y="590.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">Novo na versão 2: o Analista</text>
+<text x="872.0" y="605.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">aprova ou reprova as solicitações</text>
+<text x="872.0" y="620.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">de férias e atestados enviadas</text>
+<text x="872.0" y="635.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#000">pelo portal.</text>
+<text x="476.0" y="34.0" font-size="17" font-weight="bold" text-anchor="start" fill="#000">Diagrama de Casos de Uso — Sistema de Folha de Pagamento — versão 2</text>
+</svg>

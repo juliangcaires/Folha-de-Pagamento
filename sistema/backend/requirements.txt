@@ -1,0 +1,18 @@
+# Dependências do back-end (Python 3.12). Instalar com:  pip install -r requirements.txt
+-e ./common
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0.30,<2.1
+pymysql>=1.1
+cryptography>=42
+pydantic>=2.7,<3
+PyJWT>=2.8
+bcrypt>=4.1
+python-multipart>=0.0.9
+python-dotenv>=1.0
+httpx>=0.27
+tzdata>=2024.1
+reportlab>=4.2
+openpyxl>=3.1
+pytest>=8.2
+pypdf>=4.2

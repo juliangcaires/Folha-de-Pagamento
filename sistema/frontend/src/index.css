@@ -1,0 +1,35 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-surface font-sans text-ink antialiased; font-size: 14px; }
+  h1, h2, h3 { @apply text-ink; }
+  :focus-visible { @apply outline-none ring-2 ring-brand-400 ring-offset-1; }
+}
+
+@layer components {
+  .card { @apply rounded-card border border-line bg-white shadow-card; }
+  .card-pad { @apply card p-5; }
+  .titulo-card { @apply text-[15px] font-semibold text-ink; }
+  .sub { @apply text-xs text-ink-muted; }
+  .rotulo { @apply mb-1 block text-xs font-medium text-ink-soft; }
+  .input { @apply w-full rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-ink-faint
+    focus:border-brand-400 focus:outline-none focus:ring-2 focus:ring-brand-200 disabled:bg-surface disabled:text-ink-muted; }
+  .input-erro { @apply border-danger-fg/60 focus:border-danger-fg focus:ring-danger-bg; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg border px-3.5 py-2 text-sm font-medium transition
+    disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primario { @apply btn border-brand-600 bg-brand-600 text-white hover:bg-brand-700; }
+  .btn-secundario { @apply btn border-line bg-white text-ink hover:bg-surface; }
+  .btn-perigo { @apply btn border-danger-fg bg-white text-danger-fg hover:bg-danger-bg; }
+  .btn-link { @apply inline-flex items-center gap-1 text-sm font-medium text-brand-600 hover:text-brand-800 disabled:opacity-50; }
+  .th { @apply whitespace-nowrap bg-surface px-4 py-2.5 text-left text-[11px] font-semibold uppercase tracking-wide text-ink-muted; }
+  .td { @apply px-4 py-3 text-sm text-ink; }
+  .tr-linha { @apply border-b border-line last:border-0 hover:bg-surface/70; }
+}
